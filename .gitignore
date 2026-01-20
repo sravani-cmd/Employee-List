@@ -1,0 +1,15 @@
+# React
+node_modules/
+build/
+
+# Spring Boot / Eclipse
+.metadata/
+target/
+bin/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
